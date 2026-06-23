@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder Messaging Skill Stack"
+  short_description: "Chain strategy skills into founder messaging"
+  default_prompt: "Use $founder-messaging-skill-stack to turn this product context into positioning, narrative, sticky messaging, pitches, homepage direction, and proof gaps."
